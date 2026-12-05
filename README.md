@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:SURYA NARAYANA K R S** | | **Reg. No.: 26017252** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:18.09.2026** | | **Batch / Section:26ODJ088** | |
 
 ---
 
